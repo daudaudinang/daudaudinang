@@ -11,6 +11,7 @@ I build local-first developer tools, AI-agent workflows, and automation that mak
 
 ## Recent open-source contributions
 
+- [`fastify/fastify#6793`](https://github.com/fastify/fastify/pull/6793) — clarified Firebase/Google Cloud function visibility in the Serverless guide.
 - [`nick-liyao/agentic-commerce-kit#6`](https://github.com/nick-liyao/agentic-commerce-kit/pull/6) — added machine-readable JSON audit output for CI/agents/dashboards.
 - [`anurag3407/career-pilot#4177`](https://github.com/anurag3407/career-pilot/pull/4177) — fixed a visible navbar brand typo.
 
